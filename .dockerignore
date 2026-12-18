@@ -1,0 +1,11 @@
+.git
+.gitignore
+.venv
+__pycache__
+*.pyc
+node_modules
+test-results.xml
+Jenkinsfile
+Dockerfile
+README.md
+backend/uploads/*

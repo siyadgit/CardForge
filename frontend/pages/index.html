@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CardForge</title>
+<meta name="claude:search" content="CardForge is a card design studio. Switch between trading, tarot and playing card editors, edit text and artwork with a live 3D preview, flip the card, and save designs to a collection. Raw brutalist look with thick black borders, hard offset shadows, yellow and pink blocks and monospace type.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header>
+  <div class="logo">Card<i>Forge</i></div>
+  <div class="seg" role="tablist" aria-label="Card type" id="seg">
+    <button role="tab" data-t="trading" aria-selected="true">Trading</button>
+    <button role="tab" data-t="tarot" aria-selected="false">Tarot</button>
+    <button role="tab" data-t="playing" aria-selected="false">Playing</button>
+  </div>
+</header>
+<main>
+  <section class="panel" aria-label="Card details"><h2 id="ptitle">Trading card</h2><div id="form"></div></section>
+  <section class="stage">
+    <div class="scene"><div class="tilt" id="tilt"><div class="inner" id="inner"></div></div></div>
+    <div class="actions">
+      <button class="btn" id="flip">Flip card</button>
+      <button class="btn pri" id="save">Save to collection</button>
+      <button class="btn" id="pub" hidden>Publish to gallery</button>
+    </div>
+    <p class="hint">Move your pointer over the card to tilt it.</p>
+  </section>
+  <section class="panel coll" aria-label="My collection"><h2>My collection</h2><div class="chips" id="chips"></div></section>
+  <section class="panel coll" id="gal" aria-label="Public gallery" hidden><h2>Public gallery</h2><p class="hint" style="margin:0 0 16px">Everyone who visits CardForge can see published cards. Uploaded images stay on your device.</p><div class="gal" id="galgrid"></div></section>
+</main>
+<script src="/js/app.js"></script>
+</body>
+</html>
