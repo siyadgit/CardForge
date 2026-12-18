@@ -79,7 +79,7 @@ pipeline {
         }
 
         stage('Deploy') {
-            when { branch 'main' }
+        when { expression { env.GIT_BRANCH == 'origin/main' || env.BRANCH_NAME == 'main' } }
             steps {
                 // Create two "Secret text" credentials in Jenkins with these ids
                 withCredentials([
